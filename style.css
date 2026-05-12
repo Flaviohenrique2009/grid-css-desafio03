@@ -76,14 +76,92 @@ body {
     height: 20px;
 }
 
-.sidebar{
-    width:218px;
-    height:968px;
-   padding: 24px;
-  
-    background-color:#ffffff;
+main {
+    display: flex;
 }
-.sidebar .menuitem{
+
+.sidebar {
+    width: 218px;
+    height: 968px;
+    padding: 24px;
+    background-color: #ffffff;
+
+}
+
+.sidebar .menuitem img {
+    width: 24px;
+    height: 24px;
+
+}
+
+.sidebar .menuitem p {
+    padding-left: 24px;
+    white-space: nowrap;
+
+
+}
+
+
+.sidebar .menuitem {
     display: flex;
     align-items: center;
+    height: 52px;
+
+
 }
+
+.videos {
+
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: auto;
+    margin: 8px 12px;
+}
+
+.video {
+    margin: 16px;
+
+
+
+}
+
+.videos .video>img {
+    width: 250px;
+    height: 140px;
+}
+
+.video .video-infos {
+    width:250px;
+    display: flex;
+    margin-top:16px;
+    gap: 12px;
+
+}
+
+.videos .video-infos>img {
+    width: 42px;
+    height: 42px;
+}
+
+.video .video-infos p {
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #000000;
+
+
+}
+
+.video .video-infos span {
+    width: 124px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #3d3c3c;
+    display: block;
+    margin-top: 16px;
+
+
+}
+
+.videos .avatar {}
